@@ -1,0 +1,30 @@
+data:
+  zip_path: "C:/Users/MUTHURAMANRAMANATHAN/Downloads/cheminformatics.zip"
+  extract_dir: "C:/Users/MUTHURAMANRAMANATHAN/Downloads/Cheminformatics_updated_dataset/data/raw"
+  processed_dir: "C:/Users/MUTHURAMANRAMANATHAN/Downloads/Cheminformatics_updated_dataset/data/processed"
+  results_dir: "C:/Users/MUTHURAMANRAMANATHAN/Downloads/Cheminformatics_updated_dataset/results"
+  evo_results_dir: "C:/Users/MUTHURAMANRAMANATHAN/Downloads/Cheminformatics_updated_dataset/evolutionary_results_50plots"
+
+training:
+  seed: 42
+  num_epochs: 100
+  batch_size: 32
+  val_batch_size: 64
+  lr: 0.0005
+  weight_decay: 0.001
+  early_stopping_patience: 5
+
+ensemble:
+  # Weights can be dynamically normalized in code, these are defaults
+  dnn_weight: 0.33
+  rf_weight: 0.33
+  gb_weight: 0.34
+
+murburn:
+  label_threshold_percentile: 68
+  label_noise_prob: 0.03
+  age_senescence_cutoff: 45
+  degradation_generator: 0.008
+  degradation_target: 0.02
+  ros_masking_slope: 0.15
+  ros_masking_midpoint: 65

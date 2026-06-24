@@ -1,0 +1,41 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data & Output Directories
+data/raw/
+data/processed/
+results/
+evolutionary_results_50plots/
+cheminformatics_extracted/
+
+# Zip Files
+*.zip
+*.tar.gz
+*.tgz
+
+# Manuscripts, LaTeX, & PDF Reports
+*.pdf
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.idx
+*.ilg
+*.ind
+*.blg
+*.bbl
